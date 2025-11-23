@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+}
+
+.ser-details {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.ser-image {
+  background-color: #f0f9ff;
+  padding: 20px;
+}
+
+.ser-image img {
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.ser-name {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #1e90ff;
+}
+
+.ser-description {
+  width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  margin-right: 0px;
+}
+
+.features {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  margin-right: 0px;
+}
+
+.features li {
+  font-size: 1.5rem;
+}
+
+.benefit {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  margin-right: 0px;
+}
+
+.benefit li {
+  font-size: 1.5rem;
+}

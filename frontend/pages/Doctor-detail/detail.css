@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+}
+
+.doc-details {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.doc-image {
+  background-color: #f0f9ff;
+  padding: 20px;
+}
+
+.doc-image img {
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.name {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #1e90ff;
+}
+
+.job {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #555;
+}
+
+.opd {
+  color: #555;
+}
+
+.detail {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  margin-right: 0px;
+}
+
+.speciality {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  margin-right: 0px;
+}
+
+.qualification {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  margin-right: 0px;
+}
+
+.experience {
+  max-width: 1100px;
+  padding: 10px;
+}
