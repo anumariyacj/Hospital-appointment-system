@@ -1,12 +1,11 @@
+require('dotenv').config();
 const mongoose = require('mongoose');
 
+const uri = `mongodb+srv://${process.env.NEW_USER}:${process.env.NEW_PASSWORD}@techmindz.wj0872a.mongodb.net/?retryWrites=true&w=majority&appName=techmindz`;
+
 mongoose
-  .connect(
-    'mongodb+srv://anumariyacj:WBwEY7bNNqiX6BI3@techmindz.wj0872a.mongodb.net/?retryWrites=true&w=majority&appName=techmindz'
-  )
-  .then(() => {
-    console.log('DB connected');
-  })
+  .connect(uri)
+  .then(() => console.log('DB connected'))
   .catch(e => console.log(e));
 
 module.exports = mongoose;
